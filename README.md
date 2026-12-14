@@ -28,12 +28,12 @@ Currently looking for a **Graduate Development Program** to grow in digital tran
 
 Law offices need each person to see only what their role allows. This platform handles cases, clients, and confidential files in a full **Arabic (RTL)** interface with 5 roles (principal, consultant, lawyer, trainee, client).
 
-- 🔐 **Row-Level Security** + RBAC enforced at the database and API layers
-- 📁 File storage with version tracking and signed URLs
-- 🧾 Audit trail, soft delete, forced password change on first login
-- ✅ Zod validation and rate limiting
-- 🐳 Dockerized with a GitHub Actions CI pipeline
-- 📊 12 pages · 10 API endpoints · 6-table relational schema
+-  **Row-Level Security** + RBAC enforced at the database and API layers
+-  File storage with version tracking and signed URLs
+-  Audit trail, soft delete, forced password change on first login
+-  Zod validation and rate limiting
+-  Dockerized with a GitHub Actions CI pipeline
+-  12 pages · 10 API endpoints · 6-table relational schema
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Docker`
 
@@ -44,11 +44,11 @@ Law offices need each person to see only what their role allows. This platform h
 
 Automates the evaluation of educational documents, replacing slow manual review and generic tools that misread specialized terms.
 
-- 🤖 Gemini 2.5 Flash classifies PDF/DOCX/TXT files by subject
-- 📐 Readability scoring (Flesch-Kincaid, SMOG) adjusted per domain
-- ⚡ 10-page documents analyzed in under 60 seconds
-- 🎯 80%+ classification accuracy across 3 domains
-- 🔒 JWT authentication, files auto-deleted after 24 hours
+-  Gemini 2.5 Flash classifies PDF/DOCX/TXT files by subject
+-  Readability scoring (Flesch-Kincaid, SMOG) adjusted per domain
+-  10-page documents analyzed in under 60 seconds
+-  80%+ classification accuracy across 3 domains
+-  JWT authentication, files auto-deleted after 24 hours
 
 `Python` `Flask` `React` `Gemini 2.5 Flash` `SQLite` `JWT`
 
