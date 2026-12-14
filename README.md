@@ -65,8 +65,7 @@ Automates the evaluation of educational documents, replacing slow manual review 
 | **Backend** | Flask · Next.js API Routes · REST · Zod |
 | **Data & Security** | PostgreSQL · SQLite · JWT · RBAC · Row-Level Security |
 | **DevOps** | Docker · GitHub Actions · Git |
-| **Ways of working** | Agile · Iterative delivery |
-
+| **Methodologies** | Agile / Scrum · Clean Architecture · Requirements Engineering |
 ---
 
 ## Experience
