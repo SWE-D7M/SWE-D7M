@@ -3,7 +3,7 @@
 # Abdulrahman Al-Shammari
 
 ### Full-Stack Software Engineer
-**Secure systems · AI integration · Arabic-first products**
+**Secure systems · AI integration **
 
 📍 Hail, Saudi Arabia &nbsp;|&nbsp; 🎓 University of Hail, Software Engineering '26
 
