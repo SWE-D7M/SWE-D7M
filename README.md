@@ -83,6 +83,5 @@ System support, software testing, SQL practice, and network/application troubles
 
 [📧 Email](mailto:konaalmges@gmail.com) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/abdulrahman-alshammri-0242a93a8/)
 
-📍 Riyadh / Hail, Saudi Arabia
 
 </div>
