@@ -1,34 +1,86 @@
-# Hi, I'm Abdulrahman 👋
+<div align="center">
 
-Software Engineer · Hail, Saudi Arabia
+# Abdulrahman Al-Shammari
 
-Software Engineering graduate from the University of Hail. I build secure, database-driven web applications and integrate AI into real-world workflows.
+### Full-Stack Software Engineer
+**Secure systems · AI integration · Arabic-first products**
 
-## What I'm About
+📍 Hail, Saudi Arabia &nbsp;|&nbsp; 🎓 University of Hail, Software Engineering '26
 
-- Built a full-stack **Law Firm Management System** as the sole developer: Arabic (RTL) UI, 5 user roles, and access control enforced at both the database and API layers
-- Contributed to the **eduCAS** graduation capstone, an AI-powered educational content analysis platform built with a team
-- 5-month co-op at the General Administration of Education in Hail Region: system support, software testing, SQL, and troubleshooting
-- Focused on secure authentication, role-based access control, and Agile delivery
+</div>
 
-## Tech I Work With
+---
 
-- **Languages:** Python · TypeScript · JavaScript · SQL
-- **Frontend:** React.js · Next.js · Tailwind CSS
-- **Backend:** Flask · Next.js API Routes · RESTful APIs · Zod · JWT
-- **AI / APIs:** Google Gemini 2.5 Flash
-- **Databases & Security:** PostgreSQL (Supabase) · SQLite · RBAC · Row-Level Security
-- **Tools:** Docker · GitHub Actions · Git · VS Code
-- **Methodologies:** Agile · System Modeling
+## About
 
-## Featured Projects
+I build web applications where **who can see what** is a first-class design decision, not an afterthought.
 
-- [Law Firm Management System](https://github.com/SWE-D7M/اسم-الريبو) — Full-stack Arabic (RTL) case and document management platform with RBAC + Row-Level Security (Next.js, TypeScript, Supabase, Docker)
-- [eduCAS Backend](https://github.com/SWE-D7M/اسم-الريبو) — Flask REST API integrating Gemini 2.5 Flash to classify documents and adjust readability scoring
-- [eduCAS Frontend](https://github.com/SWE-D7M/اسم-الريبو) — React.js client for the eduCAS platform
+My independent work is a full Law Firm Management System with security enforced at both the database and API layers, and with my team I built eduCAS, an AI tool that analyzes educational documents. I enjoy taking a real-world problem and shipping a working system from database design to the UI.
 
-## Reach Me
+Currently looking for a **Graduate Development Program** to grow in digital transformation.
 
-- Email: konaalmges@gmail.com
-- LinkedIn: [Abdulrahman Al-Shammari](ضع_رابط_لينكدان)
-- Location: Hail, Saudi Arabia
+---
+
+## Featured Work
+
+### ⚖️ Law Firm Management System
+*Case & document management for law offices · Solo project*
+
+Law offices need each person to see only what their role allows. This platform handles cases, clients, and confidential files in a full **Arabic (RTL)** interface with 5 roles (principal, consultant, lawyer, trainee, client).
+
+- 🔐 **Row-Level Security** + RBAC enforced at the database and API layers
+- 📁 File storage with version tracking and signed URLs
+- 🧾 Audit trail, soft delete, forced password change on first login
+- ✅ Zod validation and rate limiting
+- 🐳 Dockerized with a GitHub Actions CI pipeline
+- 📊 12 pages · 10 API endpoints · 6-table relational schema
+
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Docker`
+
+👉 [View repository](https://github.com/SWE-D7M/اسم-الريبو)
+
+### 🎓 eduCAS: AI Educational Content Analysis
+*Graduation capstone · Team project*
+
+Automates the evaluation of educational documents, replacing slow manual review and generic tools that misread specialized terms.
+
+- 🤖 Gemini 2.5 Flash classifies PDF/DOCX/TXT files by subject
+- 📐 Readability scoring (Flesch-Kincaid, SMOG) adjusted per domain
+- ⚡ 10-page documents analyzed in under 60 seconds
+- 🎯 80%+ classification accuracy across 3 domains
+- 🔒 JWT authentication, files auto-deleted after 24 hours
+
+`Python` `Flask` `React` `Gemini 2.5 Flash` `SQLite` `JWT`
+
+👉 [Backend](https://github.com/SWE-D7M/اسم-الريبو) · [Frontend](https://github.com/SWE-D7M/اسم-الريبو)
+
+---
+
+## Toolbox
+
+| | |
+|---|---|
+| **Languages** | Python · TypeScript · JavaScript · SQL |
+| **Frontend** | React · Next.js · Tailwind CSS |
+| **Backend** | Flask · Next.js API Routes · REST · Zod |
+| **Data & Security** | PostgreSQL · SQLite · JWT · RBAC · Row-Level Security |
+| **DevOps** | Docker · GitHub Actions · Git |
+| **Ways of working** | Agile · Iterative delivery |
+
+---
+
+## Experience
+
+**IT & Software Engineering Intern (Co-op)**
+General Administration of Education in Hail Region · Jul – Dec 2025
+System support, software testing, SQL practice, and network/application troubleshooting.
+
+---
+
+<div align="center">
+
+### Let's connect
+
+[📧 Email](mailto:konaalmges@gmail.com) &nbsp;·&nbsp; [💼 LinkedIn](ضع_رابط_لينكدان)
+
+</div>
