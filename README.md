@@ -5,7 +5,7 @@
 ### Full-Stack Software Engineer
 **Secure systems · AI integration**
 
-📍 Hail, Saudi Arabia &nbsp;|&nbsp; 🎓 University of Hail, Software Engineering '26
+ Hail, Saudi Arabia &nbsp;|&nbsp;  University of Hail, Software Engineering '26
 
 </div>
 
@@ -23,7 +23,7 @@ Currently looking for a **Graduate Development Program** to grow in digital tran
 
 ## Featured Work
 
-### ⚖️ Law Firm Management System
+###  Law Firm Management System
 *Case & document management for law offices · Solo project*
 
 Law offices need each person to see only what their role allows. This platform handles cases, clients, and confidential files in a full **Arabic (RTL)** interface with 5 roles (principal, consultant, lawyer, trainee, client).
