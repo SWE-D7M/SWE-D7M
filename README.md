@@ -81,10 +81,8 @@ System support, software testing, SQL practice, and network/application troubles
 
 ### Let's connect
 
-## Reach Me
+[📧 Email](mailto:konaalmges@gmail.com) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/abdulrahman-alshammri-0242a93a8/)
 
- 📧 Email: [konaalmges@gmail.com](mailto:konaalmges@gmail.com)
- 💼 LinkedIn: [abdulrahman-alshammri](https://www.linkedin.com/in/abdulrahman-alshammri-0242a93a8/)
- 📍 Location: Riyadh / Hail, Saudi Arabia
+📍 Riyadh / Hail, Saudi Arabia
 
 </div>
