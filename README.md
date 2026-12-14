@@ -5,7 +5,7 @@
 ### Full-Stack Software Engineer
 **Secure systems · AI integration**
 
-  Riyadh / Hail, Saudi Arabia &nbsp;|&nbsp;  University of Hail, Software Engineering '26
+  Riyadh , Saudi Arabia &nbsp;|&nbsp;  University of Hail, Software Engineering '26
 
 </div>
 
