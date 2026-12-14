@@ -52,7 +52,7 @@ Automates the evaluation of educational documents, replacing slow manual review 
 
 `Python` `Flask` `React` `Gemini 2.5 Flash` `SQLite` `JWT`
 
-👉 [Backend](https://github.com/SWE-D7M/اسم-الريبو) · [Frontend](https://github.com/SWE-D7M/اسم-الريبو)
+👉 [Backend](https://github.com/SWE-D7M/educas-backend) · [Frontend](https://github.com/SWE-D7M/educas-frontend)
 
 ---
 
