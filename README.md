@@ -39,7 +39,7 @@ Law offices need each person to see only what their role allows. This platform h
 
 👉 [View repository](https://github.com/SWE-D7M/اسم-الريبو)
 
-### 🎓 eduCAS: AI Educational Content Analysis
+###  eduCAS: AI Educational Content Analysis
 *Graduation capstone · Team project*
 
 Automates the evaluation of educational documents, replacing slow manual review and generic tools that misread specialized terms.
