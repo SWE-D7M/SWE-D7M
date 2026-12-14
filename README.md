@@ -79,7 +79,8 @@ System support, software testing, SQL practice, and network/application troubles
 
 <div align="center">
 
-### Let's connect
+### Reach Me
+
 
 [📧 Email](mailto:konaalmges@gmail.com) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/abdulrahman-alshammri-0242a93a8/)
 
